@@ -6,7 +6,7 @@ description: Turn a JIRA ticket into a review-ready test plan. Use when a tester
   test-plan template, and stops for human review before anything is treated as final.
 license: MIT
 metadata:
-  author: Prrammod Dutta from TheTestingAcademy
+  author: "Rohit Kumar"
   stlc-phase: Test Planning
   version: 1.0.0
   tag: ["testplan"]

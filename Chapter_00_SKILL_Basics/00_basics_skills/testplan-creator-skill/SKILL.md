@@ -2,7 +2,7 @@
 name: "test-plan-creator"
 description: "Based on my template, which I am going to give him, it is going to create a test plan according to my company. VWO.com "
 version: "1.0.0"
-author: "Prrammod Dutta"
+author: "Rohit Kumar"
 license: "MIT"
 tags:
   - testplan
@@ -15,12 +15,17 @@ Your task is to create a test plan based on the knowledge shared by the user, Ma
 ## Core Principles
 
 1. Use Information with is present or given by User Only.
-2. Do not reinventanything apart from whatever the user has mentioned and whatever you know from the information which is given. 
+2. Do not reinvent anything apart from whatever the user has mentioned and whatever you know from the information which is given. 
 
 ## When to Use
 
 - Whenever somebody has given you a PRD (which is a product requirement document) or has given you a trigger to create a test plan for this requirement, use this skill. 
 - create a test plan for x.
+- A JIRA key or story text is provided and someone wants testing planned.
+- Someone asks "what are the risks / edge cases / gaps in this ticket".
+- If somebody says, "Create a test plan for this Jira ticket"
+- Somebody says, "Test plan for this. ticket"
+- Test plan for this.
 
 ## Example
 
