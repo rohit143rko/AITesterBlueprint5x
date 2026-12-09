@@ -4,7 +4,7 @@ Practical examples and learning materials for AI testing, Prompt Engineering, LL
 
 ![AI Tester Blueprint 5x: prompts, then skills, then AI agents for QA](images/ai-tester-blueprint-5x-hero.png)
 
-Hands-on course material from **The Testing Academy** for testers moving into AI: build Agent Skills that do real QA work, then learn how the LLMs behind them actually behave, so you can test them.
+Hands-on course material for testers moving into AI: build Agent Skills that do real QA work, then learn how the LLMs behind them actually behave, so you can test them.
 
 ---
 
